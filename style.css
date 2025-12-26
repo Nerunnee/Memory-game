@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  margin-top: 300px;
+}
+
+.box-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  width: 400px;
+  height: 300px;
+  background-color: #219ebc;
+  border-radius: 10px;
+  padding: 20px;
+  justify-content: space-around;
+}
+
+button {
+  width: 100px;
+  height: 100px;
+  background-color: #8ecae6;
+  border-radius: 10px;
+}
+
+.content-hiiden {
+  color: #219ebc;
+}
