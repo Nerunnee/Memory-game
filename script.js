@@ -26,7 +26,7 @@ for (let i = 0; i < boxesElement.length; i++) {
 
   boxElement.addEventListener("click", () => {
     box = boxes[i];
-    twoBoxes.push(box.id);
+    twoBoxes.push(box.img);
 
     console.log(twoBoxes);
     if (twoBoxes.length === 2) {
